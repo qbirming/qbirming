@@ -7,7 +7,9 @@ ________________________________________________________________________________
 
 ## A Bit About Me
 ~ I have a cat
+
 ~ Disney Lover - I'm a former Disney Cast Member
+
 ~ I like to build websites for my friends and family
 
 <!--
